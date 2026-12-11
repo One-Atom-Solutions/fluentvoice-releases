@@ -1,0 +1,7 @@
+{
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/One-Atom-Solutions/fluentvoice-releases/releases/download/v1.0.3/FluentVoice-1.0.3.apk",
+  "notes": "More natural voice, better turn-taking so the coach waits for you to finish, hands-free conversation, faster replies, and in-app updates.",
+  "mandatory": false
+}
