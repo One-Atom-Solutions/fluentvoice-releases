@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkUrl": "https://github.com/One-Atom-Solutions/fluentvoice-releases/releases/download/v1.0.5/FluentVoice-1.0.5.apk",
-  "notes": "Coach no longer stops halfway through a sentence. New natural greeting on every call. Voice restored. Better in-app updates.",
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkUrl": "https://github.com/One-Atom-Solutions/fluentvoice-releases/releases/download/v1.0.6/FluentVoice-1.0.6.apk",
+  "notes": "New Coach Voice setting: pick your tutor's character (6 voices) and it stays the same on every call. Replies now sound happy, concerned, surprised or curious to match what is said.",
   "mandatory": false
 }
