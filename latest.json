@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkUrl": "https://github.com/One-Atom-Solutions/fluentvoice-releases/releases/download/v1.0.7/FluentVoice-1.0.7.apk",
-  "sha256": "0df0a27f9217778fc8227d29282125ca432b1c172c6379fb461de76cfc5d7e33",
-  "notes": "Safer session saving, leave confirmation, accurate streaks, live-voice stability and verified updates.",
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apkUrl": "https://github.com/One-Atom-Solutions/fluentvoice-releases/releases/download/v1.0.8/FluentVoice-1.0.8.apk",
+  "sha256": "63ca6616e82e22104f99b702b61ebaebcb8d0dc03e785f27da0d766c55adb9a0",
+  "notes": "Live voice: you can interrupt the coach, faster replies, better echo handling and more expressive tone.",
   "mandatory": false
 }
